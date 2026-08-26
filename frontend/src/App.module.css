@@ -1,0 +1,100 @@
+.app {
+  min-height: 100vh;
+
+  background: #f3f4f6;
+
+  color: #111827;
+}
+
+.main {
+  max-width: 1400px;
+
+  margin: 0 auto;
+
+  padding: 32px;
+}
+
+.intro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 24px;
+
+  margin-bottom: 24px;
+}
+
+.intro h2 {
+  margin: 0;
+
+  color: #111827;
+
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.intro p {
+  margin: 7px 0 0;
+
+  color: #6b7280;
+
+  font-size: 14px;
+}
+
+.totalVideos {
+  display: flex;
+  flex-direction: column;
+
+  min-width: 130px;
+
+  padding: 14px 18px;
+
+  background: #ffffff;
+
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+}
+
+.totalVideos span {
+  color: #6b7280;
+
+  font-size: 12px;
+}
+
+.totalVideos strong {
+  margin-top: 4px;
+
+  color: #111827;
+
+  font-size: 22px;
+}
+
+.error {
+  margin-bottom: 20px;
+
+  padding: 12px 16px;
+
+  background: #fef2f2;
+
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+
+  color: #b91c1c;
+
+  font-size: 14px;
+}
+
+@media (max-width: 640px) {
+  .main {
+    padding: 20px;
+  }
+
+  .intro {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .totalVideos {
+    width: 100%;
+  }
+}
