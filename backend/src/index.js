@@ -7,14 +7,7 @@ const app = express();
 
 const PORT = process.env.PORT || 5000;
 
-app.use(cors({
-  origin: [
-    'https://shoppable-video-tau.vercel.app/', 
-    'http://localhost:5173'                 
-  ],
-  methods: ['GET', 'POST'],
-  credentials: true
-}));
+app.use(cors())
 
 app.use(express.json());
 
