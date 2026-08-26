@@ -1,4 +1,4 @@
-const API_BASE_URL = "http://localhost:5000/api";
+const API_BASE_URL = "https://shoppable-video-analytics-anha.onrender.com/api";
 
 /*
 |--------------------------------------------------------------------------
@@ -13,7 +13,7 @@ export async function getVideoAnalytics(
   const response = await fetch(
     `${API_BASE_URL}/analytics/videos?page=${page}&limit=${limit}`
   );
-
+  
   const result = await response.json();
 
   if (!response.ok) {
